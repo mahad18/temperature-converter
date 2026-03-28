@@ -1,0 +1,151 @@
+/* General page */
+.app {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #007bff;
+  padding: 12px 24px;
+  display: flex;
+  gap: 24px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Centered screens */
+.center-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.main-heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: black;
+}
+
+/* Converter page */
+.converter-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+}
+
+/* Boxes container */
+.converter-container {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+/* Individual converter box */
+.converter-box {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+/* Labels and inputs */
+.input-label {
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: black;
+}
+
+.input-field {
+  padding: 8px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 12px;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-blue {
+  background-color: #007bff;
+}
+
+.btn-blue:hover {
+  background-color: #0056b3;
+}
+
+.btn-green {
+  background-color: #28a745;
+}
+
+.btn-green:hover {
+  background-color: #1e7e34;
+}
+
+/* Result text */
+.result {
+  margin-top: 12px;
+  font-weight: bold;
+  color: black;
+}
+
+/* History box */
+.history-box {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  width: 100%;
+}
+
+.history-heading {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: black;
+}
+
+.no-history {
+  color: #666;
+}
+
+.history-list {
+  list-style-type: disc;
+  padding-left: 20px;
+  color: black;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .converter-container {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
